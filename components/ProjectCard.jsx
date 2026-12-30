@@ -40,7 +40,7 @@ export default function ProjectCard({ project }) {
           <a href={project.github}>
             <FaGithub size={24} />
           </a>
-
+          
           <a href={project.demo}>
             <FaExternalLinkAlt size={22} />
           </a>

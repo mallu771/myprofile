@@ -21,7 +21,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen flex items-center px-6 py-10"
+      className="min-h-screen flex items-center px-20 py-20 mt-10"
     >
       <div className="max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         {/* Left Content */}

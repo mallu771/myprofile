@@ -22,7 +22,7 @@ export default function Home() {
       <CursorGlow />
 
       <main className="relative bg-[#070B18] text-white min-h-screen overflow-x-hidden">
-        <Navbar1 />
+       
         <Hero1 />
      
         <Navbar />
