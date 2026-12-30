@@ -52,8 +52,7 @@ export const skills = [
   { icon: SiJest, name: "Jest" },
   
   { icon: SiDesign, name: "System Design" },
-  { icon: SiDesign, name: "DSA" },
-  
+
   
   
 ];
