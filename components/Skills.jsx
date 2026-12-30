@@ -6,7 +6,7 @@ import { skills } from "@/data/skills";
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-28 px-6">
+    <section id="skills" className="py-10 px-6">
 
       <div className="max-w-7xl mx-auto">
 

@@ -6,7 +6,7 @@ import { experiences } from "@/data/experience";
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-28 px-6">
+    <section id="experience" className="py-10 px-6">
       <div className="max-w-6xl mx-auto">
 
         <SectionTitle

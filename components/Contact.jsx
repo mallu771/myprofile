@@ -1,18 +1,15 @@
 "use client";
 
+import SectionTitle from "./SectionTitle";
+
 
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-28 px-6">
+    <section id="contact" className="py-10 px-1">
 
       <div className="max-w-3xl mx-auto">
-
-       
-    
-          Contact Me
-      
-
+          <SectionTitle title="Contect me"/>
         <form className="space-y-6">
 
           <input

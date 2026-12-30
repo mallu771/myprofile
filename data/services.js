@@ -2,7 +2,7 @@ export const services = [
   {
     title: "Frontend Development",
     description:
-      "Modern React & Next.js applications."
+      "Modern React applications."
   },
   {
     title: "Responsive Design",

@@ -6,17 +6,22 @@ import {
   FaNodeJs,
   FaGithub,
   FaDownload,
+   FaEnvelope,
+   FaInstagram,
+   FaLinkedin,
 } from "react-icons/fa";
 import {
   SiNextdotjs,
   SiTailwindcss,
+  SiLinkedin,
+  SiInstagram,
 } from "react-icons/si";
 
 export default function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen flex items-center px-6 py-24"
+      className="min-h-screen flex items-center px-6 py-10"
     >
       <div className="max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         {/* Left Content */}
@@ -49,10 +54,7 @@ export default function Hero() {
           </motion.h2>
 
           <p className="text-gray-400 mt-6 leading-8 max-w-xl mx-auto lg:mx-0">
-            I build modern, scalable and responsive web applications using
-            React.js, Next.js, Svelte, Tailwind CSS, Shadcn UI, GraphQL,
-            PostgreSQL, Express.js and Node.js with a focus on clean UI and
-            performance.
+           Dynamic Software Engineer with 3+ years of experience in full stack development, skilled in React.js, Node.js, GraphQL, PostgreSQL, and Tailwind CSS, delivering high-performance applications and innovative solutions.
           </p>
 
           {/* Buttons */}
@@ -76,13 +78,48 @@ export default function Hero() {
           </div>
 
           {/* Tech Icons */}
-          <div className="mt-12 flex flex-wrap justify-center lg:justify-start gap-6 text-3xl sm:text-4xl lg:text-5xl text-purple-400">
-            <FaReact className="hover:scale-110 transition" />
-            <SiNextdotjs className="hover:scale-110 transition" />
-            <SiTailwindcss className="hover:scale-110 transition" />
-            <FaNodeJs className="hover:scale-110 transition" />
-            <FaGithub className="hover:scale-110 transition" />
-          </div>
+     <div className="mt-12 flex flex-wrap justify-center lg:justify-start gap-6 text-3xl sm:text-4xl lg:text-5xl text-purple-400">
+
+  <a
+    href="https://github.com/mallu771"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="GitHub"
+    className="hover:scale-110 hover:text-white transition"
+  >
+    <FaGithub />
+  </a>
+
+  <a
+    href="https://www.linkedin.com/in/mallikarjun-bajantri-b19842180/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="LinkedIn"
+    className="hover:scale-110 hover:text-blue-500 transition"
+  >
+    <FaLinkedin />
+  </a>
+
+  <a
+    href="https://www.instagram.com/call_me_mallikarjunb/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram"
+    className="hover:scale-110 hover:text-pink-500 transition"
+  >
+    <FaInstagram />
+  </a>
+
+  <a
+    href="mailto:mallikarjunbajantri891@gmail.com"
+    aria-label="Email"
+    className="hover:scale-110 hover:text-red-400 transition"
+  >
+    <FaEnvelope />
+  </a>
+
+</div>
+
         </div>
 
         {/* Right Image */}

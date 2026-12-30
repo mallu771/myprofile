@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const stats = [
   {
-    number: "2.5+",
+    number: "3+",
     title: "Years Experience",
   },
   {

@@ -5,7 +5,7 @@ import Stats from "./Stats";
 
 export default function About() {
   return (
-    <section id="about" className="py-20 lg:py-28 px-5 sm:px-6">
+    <section id="about" className="py-5 lg:py-5 px-5 sm:px-6">
       <div className="max-w-7xl mx-auto">
         <SectionTitle
           title="About Me"
@@ -20,17 +20,16 @@ export default function About() {
             </h3>
 
             <p className="text-gray-400 leading-8 text-justify">
-              I am a Full Stack Developer with <strong>2.5+ years</strong> of
+              I am a Full Stack Developer with <strong>3+ years</strong> of
               experience building responsive, scalable and high-performance web
-              applications using React.js, Next.js, Svelte, JavaScript,
-              TypeScript, Tailwind CSS, GraphQL, PostgreSQL, Express.js and
+              applications using React.js, JavaScript, Tailwind CSS, GraphQL, MySQL, PostgreSQL, Express.js and
               Node.js.
             </p>
 
             <p className="text-gray-400 leading-8 mt-6 text-justify">
               I enjoy solving real-world problems, designing intuitive user
               interfaces, and developing secure backend systems. I'm
-              continuously learning technologies like Docker, Kafka and System
+              continuously learning technologies like Docker, Kafka, DSA and System
               Design to build modern cloud-ready applications.
             </p>
 
@@ -47,13 +46,16 @@ export default function About() {
 
             <div className="space-y-5">
               {[
-                ["Name", "Mallikarjun Bajantri"],
-                ["Experience", "2.5+ Years"],
-                ["Location", "Karnataka, India"],
+                ["Name", "Mallikarjun Gopal Bajantri"],
+                ["Experience", "3+ Years"],
                 ["Role", "Software Engineer"],
-                ["Frontend", "React • Next.js • Svelte"],
-                ["Backend", "Node.js • Express • GraphQL"],
-                ["Database", "PostgreSQL • MySQL"],
+                 ["Mobile", "9164026234"],
+                  ["Email", "mallikarjunbajantri891@gmail.com"],
+                  
+                // ["Frontend", "React • JavaScript • TypeScript • Tailwind CSS"],
+                // ["Backend", "Node.js • Express • GraphQL • REST APIs"],
+                // ["Database", "PostgreSQL • MySQL • MongoDB • Redis"],
+                
                 ["Languages", "Kannada • English • Telugu"],
               ].map(([label, value]) => (
                 <div

@@ -6,12 +6,12 @@ import { projects } from "@/data/projects";
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-28 px-6">
+    <section id="projects" className="py-10 px-6">
 
       <div className="max-w-7xl mx-auto">
 
         <SectionTitle
-          title="Projects"
+          title="Personal Projects"
           subtitle="Some of my recent work."
         />
 

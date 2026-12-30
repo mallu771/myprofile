@@ -14,15 +14,20 @@ export default function Timeline({ item }) {
 
       <h3 className="text-2xl font-bold">{item.role}</h3>
 
-      <p className="text-purple-400 mt-2">
+      <div className="flex flex-col sm:flex-row sm:justify-between items-start sm:items-center mt-2">
+<p className="text-purple-400 mt-2">
         {item.company}
       </p>
 
       <span className="text-gray-400 text-sm">
         {item.duration}
       </span>
+        </div>
 
-      <p className="text-gray-400 mt-4 leading-7">
+       <p className="text-purple-400 mt-2">
+        {item.Project}
+      </p>
+      <p className="text-gray-400 mt-2 leading-7">
         {item.description}
       </p>
     </motion.div>
