@@ -35,9 +35,7 @@ export default function Home() {
         <Footer />
         <ScrollToTop />
       </main>
-      <main className="bg-[#070B18] min-h-screen text-white overflow-x-hidden">
-        
-      </main>
+     
     </Loader>
   );
 }
