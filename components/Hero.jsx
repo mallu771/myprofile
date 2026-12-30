@@ -54,7 +54,7 @@ export default function Hero() {
           </motion.h2>
 
           <p className="text-gray-400 mt-6 leading-8 max-w-xl mx-auto lg:mx-0">
-           Full Stack Software Engineer with 3+ years of experience building responsive web applications, REST and GraphQL APIs and data-driven dashboards using React.js, Node.js, Express.js, JavaScript (ES6+), PostgreSQL and MySQL. Delivered production systems for ISRO and DRDO, with strong skills in reusable component design, API integration, database design, data visualization and role-based access control (RBAC).
+           Full Stack Software Engineer with 3+ years of experience building responsive web applications, REST and GraphQL APIs and data-driven dashboards using React.js, Node.js, Express.js, JavaScript (ES6+), PostgreSQL and MySQL. Delivered production systems for ISRO and DRDO, with strong skills in reusable component design, API integration, database design, data visualization and role-based access control.
           </p>
           {/* Buttons */}
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
